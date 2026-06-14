@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body sytle = " height:100vh;">
+    <div style = "align-content: center; justify-items: center; ">
+    <h1>
+        Are you gay?
+        
+    </h1>
+    <br><br>
+    <button>Yes</button>
+    <button id = "ss">No</button>
+    </div>
+</body>
+<script>
+    let btn = document.getElementById("ss");
+    btn.addEventListener("mouseover",() => {
+        btn.style.position= "absolute";
+        btn.style.left = Math.random()*500+"px";
+        btn.style.top = Math.random()*300+"px";
+    })
+</script>
+</html>
